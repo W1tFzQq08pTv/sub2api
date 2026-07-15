@@ -26,7 +26,7 @@ permissions:
 
 env:
   HOST: production
-  GHCR_IMAGE: ghcr.io/huangxida/sub2api
+  GHCR_IMAGE: ghcr.io/W1tFzQq08pTv/sub2api
 
 jobs:
   build-deploy:
